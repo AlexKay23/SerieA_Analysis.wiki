@@ -1,6 +1,6 @@
 To start it is important to get an overview of the league and general stats
 
-After quite a bit of data wrangling and stats provided by the worldfootballR package and Understat.com I was able to make a table that shows the Serie A table with some "Advanced Stats"
+After quite a bit of data wrangling and stats provided by the `worldfootballR` package and [understat.com](https://understat.com/league/Serie_A) I was able to make a table that shows the Serie A table with some "Advanced Stats"
 
 
 
