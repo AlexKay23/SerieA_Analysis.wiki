@@ -4,5 +4,6 @@ After quite a bit of data wrangling and stats provided by the `worldfootballR` p
 
 
 
-
-<img src="https://github.com/AlexKay23/SerieA_Analysis/blob/0c407c69db5402fe93b7245b9049e4a0ca5bbe31/Images/adv_stats_tbl.png" alt="Sample Image" width="550" height="550"> 
+<p align="center">
+<img src="https://github.com/AlexKay23/SerieA_Analysis/blob/0c407c69db5402fe93b7245b9049e4a0ca5bbe31/Images/adv_stats_tbl.png" alt="Sample Image" width="550" height="550">
+</p>
