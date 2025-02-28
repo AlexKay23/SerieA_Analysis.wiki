@@ -1,0 +1,1 @@
+To start it is important to get an overview of the league and general stats
